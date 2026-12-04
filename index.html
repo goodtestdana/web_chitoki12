@@ -1,136 +1,64 @@
 <!DOCTYPE html>
-<html>
+<html lang="ko">
 <head>
-	<title>Portfolio</title>
-	<!-- css files -->
+	<meta charset="utf-8">
+	<title>치토쿠의 작은 정원</title>
+	<meta name="author" content="치토쿠">
 	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css">
 	<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/bulma/0.3.1/css/bulma.min.css">
 	<link rel="stylesheet" type="text/css" href="assets/css/styles.css">
-
 	<link rel="icon" type="image/x-icon" href="assets/img/favicon.png">
-	<meta name="author" content="Hassan Ali">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 	<body>
-		<!-- Navbar -->
 		<nav class="nav container void-background">
-			<!-- This "nav-menu" is hidden on mobile -->
-			<!-- Add the modifier "is-active" to display it on mobile -->
 			<div class="nav-left">
-				<a href="http://medium.com/@hassanhelfi/" class="nav-item">
-					<span class="icon">
-						<i class="fa fa-medium"></i>
-					</span>
-				</a>
-				<a href="http://github.com/helfi92" class="nav-item">
-					<span class="icon">
-						<i class="fa fa-github"></i>
-					</span>
-				</a>
-				<a href="https://twitter.com/hassanhelfi" class="nav-item">
-					<span class="icon">
-						<i class="fa fa-twitter"></i>
-					</span>
-				</a>				
+				<a href="mailto:hello@chitoku.example" class="nav-item" aria-label="이메일 보내기"><span class="icon"><i class="fa fa-envelope"></i></span></a>
+				<a href="https://github.com/" class="nav-item" aria-label="GitHub"><span class="icon"><i class="fa fa-github"></i></span></a>
+				<a href="#social" class="nav-item" aria-label="소셜 링크"><span class="icon"><i class="fa fa-heart"></i></span></a>
 			</div>
-
 			<div class="nav-right nav-menu">
-				<a class="nav-item" href="#about">About</a>
-				<a class="nav-item" href="#projects">Projects</a>
-				<a class="nav-item" href="#social">Social</a>
+				<a class="nav-item" href="#about">소개</a>
+				<a class="nav-item" href="#projects">좋아하는 것</a>
+				<a class="nav-item" href="#social">연락하기</a>
 			</div>
-
-			<!-- This "nav-toggle" hamburger menu is only visible on mobile -->
-			<!-- You need JavaScript to toggle the "is-active" class on "nav-menu" -->
-			<span class="nav-toggle">
-				<span></span>
-				<span></span>
-				<span></span>
-			</span>
 		</nav>
-				
-		<!-- About Me -->
+
 		<section id="about" class="section section-1">
-			<div class="container has-text-centered">
-				<!-- Source: https://flic.kr/p/pAZBNK -->
-				<img class="avatar" src="assets/img/profile.png">
+			<div class="container has-text-centered hero-wrap">
+				<div class="eyebrow">HELLO, I'M</div>
+				<h1 class="name">치토쿠</h1>
+				<div class="bird-frame">
+					<img class="avatar" src="https://upload.wikimedia.org/wikipedia/commons/6/62/Pyrrhura_molinae_-pet-8a.jpg" alt="손가락 위에 앉아 있는 초록뺨 코뉴어 치토쿠">
+				</div>
+				<p class="tagline">작고 다정한 날개로, 매일의 귀여움을 배달해요.</p>
 			</div>
-			<div class="container"></br>
-				<p class="intro">
-					Lorem Khaled Ipsum is a major key to success. To succeed you must believe. When you believe, you will succeed. Mogul talk. Find peace, life is like a water fall, you’ve gotta flow. Lion! Fan luv. Eliptical talk.
-				</p>
+			<div class="container intro-card">
+				<p class="intro">안녕하세요, 저는 치토쿠예요. 초록색 깃털과 호기심 가득한 눈으로 주변을 탐험하고, 맛있는 간식과 햇살 아래 낮잠을 가장 좋아해요. 이곳은 제가 좋아하는 것들을 차곡차곡 모아둔 작은 홈페이지랍니다.</p>
 			</div>
 		</section>
-		
-		<!-- Projects -->
-		<section  id="projects" class="section section-2">
+
+		<section id="projects" class="section section-2">
 			<div class="container">
-				<div class="has-text-centered">
-					<h3 class="title is-3">Projects</h3>
-				</div>
-				
+				<div class="has-text-centered section-heading"><span class="section-kicker">A FEW OF MY FAVORITES</span><h2 class="title is-3">치토쿠가 좋아하는 것</h2></div>
 				<div class="columns is-multiline is-desktop">
-					<!-- Project 1 -->
-					<div class="column">
-						<div class="box project-text">
-							<article>
-								<div>
-									<figure class="image project-figure">
-										<img src="assets/img/project-1.jpg" alt="Image">
-									</figure>
-								</div>
-								<div>			
-									<p>
-										They don’t want us to eat. I told you all this before, when you have a swimming pool, do not use chlorine, use salt water, the healing, salt water is the healing.
-									</p>
-								</div>
-							</article>
-						</div>
-					</div>
-					<!-- Project 2 -->
-					<div class="column">
-						<div class="box project-text">
-							<article>
-								<div>
-									<figure class="image project-figure">
-										<img src="assets/img/project-2.jpg" alt="Image">
-									</figure>
-								</div>
-								<div>			
-									<p>
-										Bless up. Another one. How’s business? Boomin. Don’t ever play yourself. Life is what you make it, so let’s make it.
-									</p>
-								</div>
-							</article>
-						</div>
-					</div>
+					<div class="column"><div class="box project-text"><div class="emoji">🌿</div><h3>초록초록 산책</h3><p>창가에 앉아 바깥 풍경을 구경하고, 바람에 흔들리는 나뭇잎을 따라 고개를 갸웃하는 시간을 좋아해요.</p></div></div>
+					<div class="column"><div class="box project-text"><div class="emoji">🍎</div><h3>아삭한 간식</h3><p>사과 한 조각, 당근 한 입이면 오늘도 신나요. 맛있는 건 천천히 꼭꼭 씹어 먹는 편이에요.</p></div></div>
+					<div class="column"><div class="box project-text"><div class="emoji">🎵</div><h3>노래와 수다</h3><p>기분이 좋으면 작은 소리로 노래를 부르고, 마음에 드는 사람에게는 먼저 다가가 인사를 건네요.</p></div></div>
 				</div>
 			</div>
 		</section>
 
-		<!-- Social -->
 		<section id="social" class="section section-3">
-			<div class="container">
-				<div class="has-text-centered">					
-					<h3 class="title is-3">Let's Socialize</h3>
-				</div>
-				<div class="social-container columns">
-					<div class="column is-6 has-text-centered">
-						<a target="_blank" href="https://ca.linkedin.com/in/hassan-ali-6132468a"><img class="" src="assets/img/linkedin.png"></a>
-					</div>
-					<div class="column is-6 has-text-centered">
-						<a target="_blank" href="https://www.facebook.com/Hassan.Helfi"><img class="" src="assets/img/facebook.png"></a>
-					</div>
-				</div>
+			<div class="container has-text-centered">
+				<span class="section-kicker">KEEP IN TOUCH</span><h2 class="title is-3">치토쿠에게 인사하기</h2>
+				<p class="contact-copy">새로운 소식과 귀여운 순간을 함께 나누고 싶다면 아래 버튼을 눌러주세요.</p>
+				<a class="contact-button" href="mailto:hello@chitoku.example"><i class="fa fa-envelope"></i> hello@chitoku.example</a>
 			</div>
-		</section>	
-		
-		<!-- Footer -->
-		<section class="section-4 has-text-centered container">
-			<a href="http://www.hassanali.me/about">Hassan Ali</a>
 		</section>
-		
-		<!-- Scripts  -->
-		<script src="controller.js"></script>		
-	</body>	
+
+		<footer class="section-4 has-text-centered container">
+			<p>Made with tiny wings by <strong>치토쿠</strong> · <a href="https://commons.wikimedia.org/wiki/File:Pyrrhura_molinae_-pet-8a.jpg" target="_blank" rel="noopener">코뉴어 사진 출처 및 CC BY 2.0</a></p>
+		</footer>
+		<script src="controller.js"></script>
+	</body>
 </html>

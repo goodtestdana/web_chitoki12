@@ -1,11 +1,4 @@
-window.onload = () => {
-  const navMenu = document.querySelector('.nav-menu');
-  const navItems = document.querySelectorAll('.nav-item');
-  const hamburger = document.querySelector('.nav-toggle');
-  
-  const toggle = e => e.classList.toggle('is-active');
-  const toggleNav = ({ target }) => Array.from(navMenu.classList).includes('is-active') ? toggle(navMenu) : null;
-
-  hamburger.addEventListener('click', () => toggle(navMenu, 'is-active'));
-  Array.from(navItems).forEach(e => e.addEventListener('click', toggleNav));
-}
+window.addEventListener('load', () => {
+  // 치토쿠 홈페이지는 데스크톱 중심의 정적 페이지라 별도 메뉴 동작이 필요하지 않습니다.
+  // 템플릿을 확장해 메뉴를 추가할 때 사용할 수 있도록 오류 없이 대기합니다.
+});
